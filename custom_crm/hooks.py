@@ -1,0 +1,5 @@
+extend_doctype_class = {
+    "Opportunity": [
+        "custom_crm.overrides.opportunity.CustomOpportunity"
+    ]
+}
